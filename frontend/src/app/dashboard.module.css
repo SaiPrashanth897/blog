@@ -1,0 +1,88 @@
+.dashboardLayout {
+    padding: 2rem 0;
+    min-height: 80vh;
+}
+
+.loadingContainer {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.header {
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding-bottom: 1.5rem;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.roleBadge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    background: rgba(99, 102, 241, 0.1);
+    color: var(--primary);
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.statCard {
+    background: var(--bg-card);
+    padding: 1.5rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.statCard h3 {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+}
+
+.statValue {
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-main);
+}
+
+.actionsSection {
+    margin-bottom: 3rem;
+}
+
+.actionsSection h2,
+.recentSection h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.actionButtons {
+    display: flex;
+    gap: 1rem;
+}
+
+.emptyState {
+    color: var(--text-muted);
+    font-style: italic;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.02);
+    border-radius: var(--radius-md);
+    text-align: center;
+}
